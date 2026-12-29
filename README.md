@@ -15,9 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://prerna-sharma-only.github.io/resume/">
-    <img src="https://img.shields.io/badge/LIVE%20RESUME-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
+  
   <a href="https://www.linkedin.com/in/prerna-sharma-10425a360/">
     <img src="https://img.shields.io/badge/LINKEDIN-1E293B?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
