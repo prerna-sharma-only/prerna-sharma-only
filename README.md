@@ -271,13 +271,13 @@ Voice-based sentiment analysis application that processes speech input and appli
   />
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <img
     src="https://streak-stats.vercel.app/?user=prerna-sharma-only&theme=tokyonight&hide_border=true&background=0F172A&ring=8B5CF6&fire=8B5CF6&currStreakLabel=A78BFA"
     width="70%"
     alt="GitHub Contribution Streak"
   />
-</p>
+</p> -->
 
 ---
 
